@@ -78,7 +78,7 @@ confirm that no writer is active before removing a stale data/.collect.lock.
 The optional live Hub adapter accepts `collect --live --model "Canon EOS R6 Mark II"`.
 It checks robots rules, enforces a minimum delay and rejects redirects. Only
 use it where authorized. The live path requires stable server-rendered HTML
-and was exercised in a live pilot. No schedule is enabled. MPB, CPI and
+and was exercised in a live pilot. Live collection is off by default. MPB, CPI and
 eBay observations remain frozen inputs. The fixture and live parser consume
 English pages. A yearless date is interpreted relative to UTC or the supplied
 replay date. Recheck the source if page structure or currency changes.
@@ -93,6 +93,26 @@ effects. Retention calculations use a November 2026 US CPI proxy. Consult
 [research notes](docs/research-v0.8.md) for methods and sources. Those
 archived notes refer to the former script names. The CLI above supersedes
 the old run instructions.
+
+## Daily panel
+
+[Daily camera panel](https://github.com/YuMi-coding/GearMetrics/actions/workflows/daily.yml) runs at 06:17 America/Chicago.
+It checks replay and rate limiting, validates saved observations and rebuilds
+the panel on a temporary runner. Pushes changing the workflow run only this audit.
+The audit reports the observation count before any live refresh.
+
+The [source terms](https://usedcamerahub.com/terms) ask data users to contact
+the operator. Leave the repository Actions variable `HUB_PUBLIC_COLLECTION`
+unset until daily requests for 26 models and public redistribution of the
+aggregates are approved. Set it to `approved` to enable scheduled or manual
+collection on main. Remove it to pause future live runs. Avoid running a
+second timer against the same source.
+
+The live job restores `observations/updates.csv` into a fresh workspace.
+It pushes only this file to main after a complete successful refresh with
+new observations. Any failed model blocks publication for the whole batch.
+Check the Actions log for errors. After resolving them, use Run workflow on main.
+The frozen study inputs remain unchanged.
 
 ## Development
 
