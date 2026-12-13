@@ -1,0 +1,92 @@
+name: Daily camera panel
+on:
+  schedule:
+    - cron: '17 6 * * *'
+      timezone: America/Chicago
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/daily.yml']
+
+permissions:
+  contents: read
+concurrency:
+  group: gearmetrics-daily
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Check replay, deduplication and rate limits
+        env:
+          PYTHONPATH: src
+        run: python -m unittest tests.test_daily -v
+      - name: Validate history and rebuild the panel offline
+        env:
+          PYTHONPATH: src
+        run: |
+          set -eu
+          python -m gearmetrics --workspace runs/audit init
+          if test -f observations/updates.csv; then
+            cp observations/updates.csv runs/audit/data/
+          fi
+          python -m gearmetrics --workspace runs/audit run panel
+          echo "Offline rebuild before collection. No live prices in this step." >> "$GITHUB_STEP_SUMMARY"
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          from gearmetrics.repository import load
+          from pathlib import Path
+          rows = load(Path('runs/audit/results/observed_panel.csv'))
+          print(f"Observations: {len(rows)}")
+          PY
+
+  collect:
+    needs: audit
+    if: github.ref == 'refs/heads/main' && github.event_name != 'push' && vars.HUB_PUBLIC_COLLECTION == 'approved'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Restore observations, refresh and validate
+        run: |
+          set -eu
+          python -m gearmetrics --workspace runs/live init
+          if test -f observations/updates.csv; then
+            cp observations/updates.csv runs/live/data/
+          fi
+          python -m gearmetrics.daily runs/live
+          python -m gearmetrics --workspace runs/live validate
+      - name: Publish only complete, changed snapshots
+        run: |
+          set -eu
+          if ! test -f runs/live/data/updates.csv; then
+            echo "No new prices." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          mkdir -p observations
+          cp runs/live/data/updates.csv observations/updates.csv
+          git add -- observations/updates.csv
+          if git diff --cached --quiet; then
+            echo "No new prices." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh camera prices for $(date -u +%F)"
+          git push origin HEAD:main
