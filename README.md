@@ -94,6 +94,41 @@ effects. Retention calculations use a November 2026 US CPI proxy. Consult
 archived notes refer to the former script names. The CLI above supersedes
 the old run instructions.
 
+## Offline diagnostics
+
+Run `gearmetrics --workspace runs/check diagnose` after installation, or
+`PYTHONPATH=src python -m gearmetrics --workspace runs/check diagnose`
+from a checkout. No network requests are made. This command writes three
+CSVs under the workspace's `results/` and leaves the original 35-file
+`run` benchmark intact.
+
+- `panel_coverage.csv` counts direct Hub snapshots and optional local updates.
+  Adjacent trailing windows are disjoint if the gap is at least the later
+  window length, assuming each ends on its publication date. In the frozen
+  sample, 38 observations cover 27 bodies. All 11 repeat pairs overlap.
+  Inferred prices are excluded. These data cannot validate monthly forecasts.
+- `design_vif.csv` projects each centered, normalized predictor on the
+  others. Constant and dependent columns are flagged separately. This is a
+  linear design diagnostic, not an uncertainty estimate for the age curve.
+  In the extended sample the highest VIF is 2.74 for wide.
+- `line_comparison.csv` reuses the leave-one-product-line-out predictions.
+  Body MAE weights each camera equally. Line MAE averages absolute errors
+  within each line before averaging across lines. Negative deltas improve on
+  the baseline. Both metrics measure retention in percentage points.
+
+| Extended sample, 49 bodies | Body MAE | Line MAE | Lines improved out of 25 |
+| --- | ---: | ---: | ---: |
+| Baseline | 5.55 | 5.95 | — |
+| Dual CFexpress | 5.68 | 6.23 | 12 |
+| Wide 4K120 | 4.82 | 4.72 | 18 |
+| Both | 5.03 | 5.07 | 16 |
+
+The baseline uses age, real launch price, replacement status, brand and
+DSLR status. The wide flag captures 4K120 at up to 1.1× crop. Its line MAE
+gain shrinks to 0.50 points in the 40-body mirrorless grade-pick sample.
+These are exploratory comparisons on dealer quotes. No causal premium or
+future transaction price follows from the scores.
+
 ## Daily panel
 
 [Daily camera panel](https://github.com/YuMi-coding/GearMetrics/actions/workflows/daily.yml) runs at 06:17 America/Chicago.
