@@ -1,0 +1,94 @@
+row_id,model,sold_date,usd,origin,update_utc,url,screen
+1,a7-iii,2026-12-10,792,US,2026-12-13,https://cameraprice.watch/used/sony-a7-iii/us/,ungraded
+2,a7-iii,2026-12-10,792,US,2026-12-13,https://cameraprice.watch/used/sony-a7-iii/us/,ungraded
+3,a7-iii,2026-12-09,880,US,2026-12-13,https://cameraprice.watch/used/sony-a7-iii/us/,ungraded
+4,a7-iii,2026-12-09,805,US,2026-12-13,https://cameraprice.watch/used/sony-a7-iii/us/,ungraded
+5,a7-iv,2026-12-11,1466,US,2026-12-12,https://cameraprice.watch/used/sony-a7-iv/us/,ungraded
+6,a7-iv,2026-12-10,1333,JP,2026-12-12,https://cameraprice.watch/used/sony-a7-iv/us/,ungraded
+7,a7-iv,2026-12-09,1397,US,2026-12-12,https://cameraprice.watch/used/sony-a7-iv/us/,ungraded
+8,a7-iv,2026-12-09,1485,US,2026-12-12,https://cameraprice.watch/used/sony-a7-iv/us/,ungraded
+9,a7r-iii,2026-12-08,800,US,2026-12-10,https://cameraprice.watch/used/sony-a7r-iii/us/,ungraded
+10,a7r-iii,2026-12-06,954,US,2026-12-10,https://cameraprice.watch/used/sony-a7r-iii/us/,ungraded
+11,a7r-iii,2026-12-03,749,US,2026-12-10,https://cameraprice.watch/used/sony-a7r-iii/us/,ungraded
+12,a7r-iii,2026-12-02,521,GB,2026-12-10,https://cameraprice.watch/used/sony-a7r-iii/us/,ungraded
+13,a7r-iv,2026-12-09,1480,JP,2026-12-10,https://cameraprice.watch/used/sony-a7r-iv/us/,ungraded
+14,a7r-iv,2026-12-07,1968,US,2026-12-10,https://cameraprice.watch/used/sony-a7r-iv/us/,ungraded
+15,a7r-iv,2026-12-07,1262,US,2026-12-10,https://cameraprice.watch/used/sony-a7r-iv/us/,ungraded
+16,a7r-iv,2026-12-07,1524,US,2026-12-10,https://cameraprice.watch/used/sony-a7r-iv/us/,ungraded
+17,a7r-v,2026-12-11,1910,KR,2026-12-12,https://cameraprice.watch/used/sony-a7r-v/us/,ungraded
+18,a7r-v,2026-12-10,2195,JP,2026-12-12,https://cameraprice.watch/used/sony-a7r-v/us/,ungraded
+19,a7r-v,2026-12-08,2164,US,2026-12-12,https://cameraprice.watch/used/sony-a7r-v/us/,ungraded
+20,a7r-v,2026-12-07,2190,US,2026-12-12,https://cameraprice.watch/used/sony-a7r-v/us/,ungraded
+21,a7c,2026-12-02,872,CN,2026-12-11,https://cameraprice.watch/used/sony-a7c/us/,ungraded
+22,a7c,2026-12-02,793,US,2026-12-11,https://cameraprice.watch/used/sony-a7c/us/,ungraded
+23,a7c,2026-11-29,1078,US,2026-12-11,https://cameraprice.watch/used/sony-a7c/us/,ungraded
+24,a9,2026-12-11,1087,JP,2026-12-11,https://cameraprice.watch/used/sony-a9/us/,ungraded
+25,a9,2026-12-01,1139,US,2026-12-11,https://cameraprice.watch/used/sony-a9/us/,ungraded
+26,a9,2026-11-27,1069,JP,2026-12-11,https://cameraprice.watch/used/sony-a9/us/,ungraded
+27,a9,2026-11-25,1276,US,2026-12-11,https://cameraprice.watch/used/sony-a9/us/,ungraded
+28,a1,2026-12-08,2972,US,2026-12-11,https://cameraprice.watch/used/sony-a1/us/,ungraded
+29,a1,2026-12-06,3100,US,2026-12-11,https://cameraprice.watch/used/sony-a1/us/,ungraded
+30,a1,2026-11-30,2928,JP,2026-12-11,https://cameraprice.watch/used/sony-a1/us/,ungraded
+31,a1,2026-11-29,3067,US,2026-12-11,https://cameraprice.watch/used/sony-a1/us/,ungraded
+32,Canon EOS R5 Mark II,2026-12-09,3072,US,2026-12-11,https://cameraprice.watch/used/canon-eos-r5-mark-ii/us/,ungraded
+33,Canon EOS R5 Mark II,2026-12-05,2970,US,2026-12-11,https://cameraprice.watch/used/canon-eos-r5-mark-ii/us/,ungraded
+34,Canon EOS R5 Mark II,2026-12-04,3368,JP,2026-12-11,https://cameraprice.watch/used/canon-eos-r5-mark-ii/us/,ungraded
+35,Canon EOS R5 Mark II,2026-12-03,3170,US,2026-12-11,https://cameraprice.watch/used/canon-eos-r5-mark-ii/us/,ungraded
+36,Canon EOS R6 Mark II,2026-12-11,1531,US,2026-12-13,https://cameraprice.watch/used/canon-eos-r6-mark-ii/us/,ungraded
+37,Canon EOS R6 Mark II,2026-12-10,1486,US,2026-12-13,https://cameraprice.watch/used/canon-eos-r6-mark-ii/us/,ungraded
+38,Canon EOS R6 Mark II,2026-12-09,1822,US,2026-12-13,https://cameraprice.watch/used/canon-eos-r6-mark-ii/us/,ungraded
+39,Canon EOS R6 Mark II,2026-12-09,1600,US,2026-12-13,https://cameraprice.watch/used/canon-eos-r6-mark-ii/us/,ungraded
+40,Canon EOS R8,2026-12-08,1000,US,2026-12-10,https://cameraprice.watch/used/canon-eos-r8/us/,ungraded
+41,Canon EOS R8,2026-12-08,858,US,2026-12-10,https://cameraprice.watch/used/canon-eos-r8/us/,ungraded
+42,Canon EOS R8,2026-12-07,1008,US,2026-12-10,https://cameraprice.watch/used/canon-eos-r8/us/,ungraded
+43,Canon EOS R8,2026-12-03,1060,US,2026-12-10,https://cameraprice.watch/used/canon-eos-r8/us/,ungraded
+44,Nikon Z6 II,2026-12-06,563,US,2026-12-11,https://cameraprice.watch/used/nikon-z6-ii/us/,ungraded
+45,Nikon Z6 II,2026-12-06,769,US,2026-12-11,https://cameraprice.watch/used/nikon-z6-ii/us/,ungraded
+46,Nikon Z6 II,2026-12-02,852,US,2026-12-11,https://cameraprice.watch/used/nikon-z6-ii/us/,ungraded
+47,Nikon Z6 II,2026-11-26,687,US,2026-12-11,https://cameraprice.watch/used/nikon-z6-ii/us/,ungraded
+48,Nikon Z7 II,2026-12-07,1500,JP,2026-12-12,https://cameraprice.watch/used/nikon-z7-ii/us/,ungraded
+49,Nikon Z7 II,2026-12-06,850,US,2026-12-12,https://cameraprice.watch/used/nikon-z7-ii/us/,ungraded
+50,Nikon Z7 II,2026-12-04,1611,JP,2026-12-12,https://cameraprice.watch/used/nikon-z7-ii/us/,ungraded
+51,Nikon Z7 II,2026-12-04,1400,US,2026-12-12,https://cameraprice.watch/used/nikon-z7-ii/us/,ungraded
+52,Nikon Z5,2026-12-04,524,IT,2026-12-08,https://cameraprice.watch/used/nikon-z5/us/,ungraded
+53,Nikon Z5,2026-12-01,595,US,2026-12-08,https://cameraprice.watch/used/nikon-z5/us/,ungraded
+54,Nikon Z5,2026-11-25,556,HK,2026-12-08,https://cameraprice.watch/used/nikon-z5/us/,ungraded
+55,Nikon Z5,2026-11-25,730,CN,2026-12-08,https://cameraprice.watch/used/nikon-z5/us/,ungraded
+56,Nikon Zf,2026-12-09,1527,JP,2026-12-12,https://cameraprice.watch/used/nikon-zf/us/,ungraded
+57,Nikon Zf,2026-12-08,1389,JP,2026-12-12,https://cameraprice.watch/used/nikon-zf/us/,ungraded
+58,Nikon Zf,2026-12-07,1550,US,2026-12-12,https://cameraprice.watch/used/nikon-zf/us/,ungraded
+59,Nikon Zf,2026-12-07,1700,US,2026-12-12,https://cameraprice.watch/used/nikon-zf/us/,ungraded
+60,Canon EOS R5,2026-12-12,1982,JP,2026-12-12,https://cameraprice.watch/used/canon-eos-r5/us/,ungraded
+61,Canon EOS R5,2026-12-09,1449,JP,2026-12-12,https://cameraprice.watch/used/canon-eos-r5/us/,ungraded
+62,Canon EOS R5,2026-12-07,2196,JP,2026-12-12,https://cameraprice.watch/used/canon-eos-r5/us/,ungraded
+63,Canon EOS R5,2026-12-07,1300,US,2026-12-12,https://cameraprice.watch/used/canon-eos-r5/us/,review
+64,Nikon Z8,2026-12-10,2774,US,2026-12-12,https://cameraprice.watch/used/nikon-z8/us/,ungraded
+65,Nikon Z8,2026-12-09,2477,US,2026-12-12,https://cameraprice.watch/used/nikon-z8/us/,ungraded
+66,Nikon Z8,2026-12-09,2725,US,2026-12-12,https://cameraprice.watch/used/nikon-z8/us/,ungraded
+67,Nikon Z8,2026-12-08,2626,US,2026-12-12,https://cameraprice.watch/used/nikon-z8/us/,ungraded
+68,Nikon Z9,2026-12-11,2872,JP,2026-12-11,https://cameraprice.watch/used/nikon-z9/us/,ungraded
+69,Nikon Z9,2026-12-06,2800,JP,2026-12-11,https://cameraprice.watch/used/nikon-z9/us/,ungraded
+70,Nikon Z9,2026-12-01,3171,US,2026-12-11,https://cameraprice.watch/used/nikon-z9/us/,ungraded
+71,Nikon Z9,2026-11-30,3270,US,2026-12-11,https://cameraprice.watch/used/nikon-z9/us/,ungraded
+72,Canon EOS RP,2026-12-10,476,US,2026-12-12,https://cameraprice.watch/used/canon-eos-rp/us/,ungraded
+73,Canon EOS RP,2026-12-10,445,US,2026-12-12,https://cameraprice.watch/used/canon-eos-rp/us/,ungraded
+74,Canon EOS RP,2026-12-09,532,US,2026-12-12,https://cameraprice.watch/used/canon-eos-rp/us/,ungraded
+75,Canon EOS RP,2026-12-06,480,US,2026-12-12,https://cameraprice.watch/used/canon-eos-rp/us/,ungraded
+76,Nikon Z6,2026-12-05,757,US,2026-12-08,https://cameraprice.watch/used/nikon-z6/us/,ungraded
+77,Nikon Z6,2026-12-01,734,JP,2026-12-08,https://cameraprice.watch/used/nikon-z6/us/,ungraded
+78,Nikon Z6,2026-12-01,613,US,2026-12-08,https://cameraprice.watch/used/nikon-z6/us/,review
+79,Nikon Z6,2026-12-01,710,US,2026-12-08,https://cameraprice.watch/used/nikon-z6/us/,ungraded
+80,Panasonic S5 II,2026-12-09,1239,US,2026-12-11,https://cameraprice.watch/used/panasonic-lumix-s5-ii/us/,ungraded
+81,Panasonic S5 II,2026-12-06,1200,US,2026-12-11,https://cameraprice.watch/used/panasonic-lumix-s5-ii/us/,ungraded
+82,Panasonic S5 II,2026-12-04,1150,US,2026-12-11,https://cameraprice.watch/used/panasonic-lumix-s5-ii/us/,ungraded
+83,Panasonic S5 II,2026-12-03,1338,US,2026-12-11,https://cameraprice.watch/used/panasonic-lumix-s5-ii/us/,ungraded
+84,Canon 5D IV,2026-12-10,749,US,2026-12-12,https://cameraprice.watch/used/canon-eos-5d-mark-iv/us/,ungraded
+85,Canon 5D IV,2026-12-09,1020,US,2026-12-12,https://cameraprice.watch/used/canon-eos-5d-mark-iv/us/,ungraded
+86,Canon 5D IV,2026-12-09,710,JP,2026-12-12,https://cameraprice.watch/used/canon-eos-5d-mark-iv/us/,ungraded
+87,Canon 5D IV,2026-12-09,684,VN,2026-12-12,https://cameraprice.watch/used/canon-eos-5d-mark-iv/us/,ungraded
+88,Nikon D850,2026-12-10,1585,JP,2026-12-12,https://cameraprice.watch/used/nikon-d850/us/,ungraded
+89,Nikon D850,2026-12-09,1169,JP,2026-12-12,https://cameraprice.watch/used/nikon-d850/us/,ungraded
+90,Nikon D850,2026-12-09,1300,US,2026-12-12,https://cameraprice.watch/used/nikon-d850/us/,ungraded
+91,Nikon D850,2026-12-09,1386,US,2026-12-12,https://cameraprice.watch/used/nikon-d850/us/,ungraded
+92,Panasonic S5,2026-12-07,800,US,2026-12-07,https://cameraprice.watch/used/panasonic-lumix-s5/us/,ungraded
+93,Panasonic S5,2026-12-06,748,US,2026-12-07,https://cameraprice.watch/used/panasonic-lumix-s5/us/,ungraded

@@ -1,0 +1,4 @@
+model,announced,msrp,used_low,used_high,grade,new_advertised,used_source,new_source,announcement
+a7s-iii,2020-07,3499,2669,2669,Excellent,3699.99,https://www.mpb.com/en-us/product/sony-alpha-a7s-iii,https://electronics.sony.com/imaging/interchangeable-lens-cameras/all-interchangeable-lens-cameras/p/ilce7sm3-b,see cameras.csv
+zv-e1,2023-03,2199.99,1829,1829,Excellent,2199.99,https://www.mpb.com/en-us/product/sony-zv-e1,https://electronics.sony.com/imaging/interchangeable-lens-cameras/all-interchangeable-lens-cameras/p/ilczve1-b,https://sony.mediaroom.com/2023-03-29-Sony-Electronics-Announces-the-ZV-E1%2C-a-New-Full-Frame%2C-Interchangeable-Lens-Camera-for-Video-Creators
+fx3,,,3409,3809,mixed,,https://www.mpb.com/en-us/category/used-cameras/mirrorless-cameras/sony-fe-mirrorless-cameras,,

@@ -1,0 +1,12 @@
+[Unit]
+Description=Refresh GearMetrics camera prices
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/gearmetrics
+Environment=PYTHONPATH=src
+Environment=LC_ALL=C
+ExecStart=/usr/bin/env python3.12 -m gearmetrics.daily %h/gearmetrics/runs/live
+TimeoutStartSec=30min
+UMask=0077
+NoNewPrivileges=true

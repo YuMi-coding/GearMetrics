@@ -1,0 +1,17 @@
+model,line,announced,msrp,ask,replaced,slots,wide,dslr,quote_url,launch_url,method
+Canon EOS R,Canon R,2018-09,2299,754,0,SD,0,0,https://www.mpb.com/en-us/product/canon-eos-r,https://www.dpreview.com/news/4985835462/canon-full-frame-mirrorless-system-begins-with-debut-of-eos-r/,grade_pick
+Canon EOS RP,Canon RP,2019-02,1299,534,0,SD,0,0,https://www.mpb.com/en-us/product/canon-eos-rp,https://www.dpreview.com/articles/1575146892/hands-on-with-the-canon-eos-rp/,grade_pick
+Nikon Z6,Nikon Z6,2018-08,1999,724,1,B,0,0,https://www.mpb.com/en-us/product/nikon-z6,https://nikonrumors.com/2018/08/22/__trashed.aspx/,grade_pick
+Nikon Z7,Nikon Z7,2018-08,3399,1159,1,B,0,0,https://www.mpb.com/en-us/product/nikon-z7,https://nikonrumors.com/2018/08/22/__trashed.aspx/,grade_pick
+Panasonic S1R,Panasonic S1R,2019-02,3699,1399,1,B+SD,0,0,https://www.mpb.com/en-us/product/panasonic-lumix-dc-s1r,https://www.dpreview.com/news/panasonic-lumix-s1r-arrives-in-april-for-3699-body-only/,grade_pick
+Panasonic S1H,Panasonic S1H,2019-08,3999,1499,0,SD+SD,0,0,https://www.mpb.com/en-us/product/panasonic-lumix-dc-s1h,https://na.panasonic.com/news/panasonic-launches-a-new-full-frame-mirrorless-camera-the-lumix-s1h-with-cinema-quality-video-and-the-worlds-first-6k-24p-321-recording-capability,grade_pick
+Panasonic S5 II,Panasonic S5,2023-01,1999,1399,0,SD+SD,0,0,https://www.mpb.com/en-us/product/panasonic-lumix-s5-ii,https://na.panasonic.com/news/panasonic-announces-highly-anticipated-lumix-s5ii-and-s5iix-at-consumer-electronics-show-2023,grade_pick
+Panasonic S5 IIX,Panasonic S5,2023-01,2199,1589,0,SD+SD,0,0,https://www.mpb.com/en-us/product/panasonic-lumix-s5-iix,https://na.panasonic.com/news/panasonic-announces-highly-anticipated-lumix-s5ii-and-s5iix-at-consumer-electronics-show-2023,grade_pick
+Canon 1D X III,Canon 1D X,2020-01,6499,2659,0,B+B,0,1,https://www.mpb.com/en-us/product/canon-eos-1dx-mark-iii,https://www.dpreview.com/reviews/9861454087/canon-eos-1-d-x-iii-review/,grade_pick
+Canon 5D IV,Canon 5D,2016-08,3499,894,0,CompactFlash+SD,0,1,https://www.mpb.com/en-us/product/canon-eos-5d-mark-iv,https://www.dpreview.com/news/4390091201/canon-announces-full-frame-eos-5d-mark-iv-with-30mp-sensor-and-dual-pixel-af/,grade_pick
+Nikon D850,Nikon D850,2017-08,3299,1419,0,B+SD,0,1,https://www.mpb.com/en-us/product/nikon-d850,https://www.nikonusa.com/press-room/full-frame-extreme-speed-epic-r,grade_pick
+Nikon D780,Nikon D780,2020-01,2299,1219,0,SD+SD,0,1,https://www.mpb.com/en-us/product/nikon-d780,https://www.nikonusa.com/press-room/d780-announcement,grade_pick
+Panasonic S5,Panasonic S5,2020-09,1999,954,1,SD+SD,0,0,https://www.mpb.com/en-us/product/panasonic-lumix-dc-s5,https://na.panasonic.com/news/new-hybrid-full-frame-mirrorless-camera-the-lumix-s5,sku3992768
+Canon R5 C,Canon EOS R5,2022-01,4499,2349,0,B+SD,1,0,https://www.mpb.com/en-us/product/canon-eos-r5-c,https://www.usa.canon.com/newsroom/2022/20220119-product,sku4013696
+Nikon D5 XQD,Nikon D5,2016-01,6499,,1,B+B,0,1,https://www.mpb.com/en-us/product/nikon-d5-dual-xqd,https://www.imaging-resource.com/cameras/nikon-d5-review/prices/,no_excellent
+Nikon D6,Nikon D6,2020-02,6499,,0,B+B,0,1,https://www.mpb.com/en-us/product/nikon-d6,https://www.nikonusa.com/press-room/d6-available,no_stock
