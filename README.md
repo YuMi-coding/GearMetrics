@@ -129,6 +129,41 @@ gain shrinks to 0.50 points in the 40-body mirrorless grade-pick sample.
 These are exploratory comparisons on dealer quotes. No causal premium or
 future transaction price follows from the scores.
 
+## Video sensitivity analysis
+
+From the repository root, run `PYTHONPATH=src python -m gearmetrics --workspace runs/check stability`.
+This offline analysis uses the frozen design cohorts, not live price updates.
+It writes `results/wide_stability.csv` and `results/heldout_residuals.csv` inside the workspace.
+
+Each comparison holds out an entire product line. Negative deltas favor the added
+terms. The original two-stage fit is included for comparison. Ridge models fit
+log retention with an unpenalized intercept and training-fold standardized
+predictors. The objective is summed squared error plus 1 or 10 times the squared
+coefficient norm. Predicted percentages use direct exponentiation without
+clipping. Age enters as years (exp), log(1 + years) (power), or years with
+a slope change at five years (hinge). These are sensitivity checks on the
+same data, not independent model selection and testing.
+
+| Added wide flag, exponential ridge with penalty 1 | 49 bodies, delta pp | 40 mirrorless grade picks, delta pp |
+| --- | ---: | ---: |
+| Standard controls | −0.74 | −0.12 |
+| Plus January 2020 or later launch | −0.23 | +0.14 |
+| Plus dual CFexpress | −0.98 | −0.04 |
+| Plus both | −0.33 | +0.07 |
+
+The January 2020 cutoff is exploratory. With one valuation period it is
+a step in age. It cannot isolate sensor or processor generations. The final
+contrast adds Canon and Nikon interactions with wide to both controls and
+the wide main effect. There are no wide Panasonic observations in these
+cohorts. Residuals use the model before interactions. Positive gaps mean
+the observed asking price retained more value than predicted.
+
+The intervals are the central 95% of 5,000 paired resamples of equally
+weighted line MAE differences (seed 20261213). Predictions stay fixed.
+These intervals describe sensitivity to line composition. They omit refit
+uncertainty, dependence across overlapping training sets and multiple-testing
+adjustments. No causal premium can be inferred.
+
 ## Daily panel
 
 [Daily camera panel](https://github.com/YuMi-coding/GearMetrics/actions/workflows/daily.yml) runs at 06:17 America/Chicago.

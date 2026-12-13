@@ -24,6 +24,7 @@ def parser():
     sub.add_parser("init", help="copy the frozen input tables into a new data directory")
     sub.add_parser("validate", help="check input schemas, keys and values")
     sub.add_parser("diagnose", help="audit snapshot coverage, collinearity and held-out errors")
+    sub.add_parser("stability", help="compare held-out curves and bootstrap product-line errors")
     run = sub.add_parser("run", help="reproduce one study or all nine")
     run.add_argument("study", nargs="?", choices=("all", *STUDIES), default="all")
     collect = sub.add_parser("collect", help="preview a Hub refresh or commit with --write")
@@ -57,9 +58,8 @@ def main(argv=None):
             else:
                 count = validate()
                 print(f"Validated {count} tables")
-                if args.action == "diagnose":
-                    from .analysis import diagnose
-                    diagnose.run()
+                if args.action in ("diagnose", "stability"):
+                    import_module(f"gearmetrics.analysis.{args.action}").run()
                     print(f"Results: {ws.output}")
                 if args.action == "run":
                     for name in STUDIES if args.study == "all" else [args.study]:
