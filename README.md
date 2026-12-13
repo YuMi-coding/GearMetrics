@@ -1,0 +1,107 @@
+# GearMetrics
+
+GearMetrics studies how cameras retain value. It separates used dealer quotes,
+reported sales and historical estimates, adjusts launch prices with US CPI,
+and tests price models on held-out bodies and product lines.
+
+Version 0.9.0 packages the December 2026 camera study. Nine offline studies
+produce the same 35 CSV files as v0.8. The analysis has no third-party
+runtime dependencies. Python 3.12 is the tested interpreter.
+
+[Related work and benchmark audit (Chinese, English abstract)](docs/related-work.md)
+
+See [daily price collection](docs/collection.md) for the live pilot and optional Linux timer.
+
+## Start here
+
+From the unpacked repository, run the following in a Python 3.12 environment.
+
+```sh
+python -m pip install .
+gearmetrics --version
+gearmetrics validate
+gearmetrics run
+python -m unittest discover -v
+```
+
+With uv, use `uv sync --locked` and prefix commands with `uv run`.
+For a source checkout without installing anything, set `PYTHONPATH=src`
+and run `python -m gearmetrics run` from the repository root.
+
+Results land in `results/` under the workspace, which defaults to the
+current directory. The bundled snapshot is used unless the workspace has
+its own `data/`. Use a dedicated workspace to avoid unrelated CSV files.
+Running a study replaces that study's result files. The input files remain
+unchanged. Each CSV is written by temporary file and replacement.
+
+## Commands
+
+| Command | Purpose |
+| --- | --- |
+| `gearmetrics --workspace runs/demo init` | Copy 14 input tables. Refuse an existing data directory. |
+| `gearmetrics --workspace runs/demo validate` | Check structure, numeric values, dates and key relationships. |
+| `gearmetrics --workspace runs/demo run panel` | Build price panels and compare channels. |
+| `gearmetrics run design` | Rank candidate designs and reproduce validation scores. |
+| `gearmetrics run --help` | List the available studies. |
+
+Place the global workspace argument before the command. Run all studies
+with `run` or select one of the following.
+
+| Study | Useful output |
+| --- | --- |
+| depreciation | results.csv, models.csv |
+| features | features.csv, residuals.csv |
+| robustness | robustness.csv |
+| video | video_scores.csv |
+| substitution | substitution.csv |
+| media | storage_scores.csv |
+| crossbrand | coverage.csv, cross_scores.csv |
+| design | design_pairs.csv, r6ii_check.csv |
+| panel | observed_panel.csv, channel_gaps.csv |
+
+## Replay a collection safely
+
+The fixture is synthetic test input. Keep it in a separate demo workspace.
+
+```sh
+gearmetrics --workspace runs/demo init
+gearmetrics --workspace runs/demo collect --html-dir tests/fixtures --model "Canon EOS R6 Mark II" --as-of 2026-12-13
+```
+
+Without `--write`, collection only previews new rows. To persist a replay,
+append `--write` to the second command, then run the panel study in that
+workspace. Repeating the same observation has no effect. A conflicting
+price for the same body and date aborts the batch. A partial fetch never
+commits. A lock protects local writers. If a process is killed while writing,
+confirm that no writer is active before removing a stale data/.collect.lock.
+
+The optional live Hub adapter accepts `collect --live --model "Canon EOS R6 Mark II"`.
+It checks robots rules, enforces a minimum delay and rejects redirects. Only
+use it where authorized. The live path requires stable server-rendered HTML
+and was exercised in a live pilot. No schedule is enabled. MPB, CPI and
+eBay observations remain frozen inputs. The fixture and live parser consume
+English pages. A yearless date is interpreted relative to UTC or the supplied
+replay date. Recheck the source if page structure or currency changes.
+
+## Research limits
+
+The 49-body extended sample includes five individual quotes and four DSLR
+bodies. Historical changes derived from rounded percentages are separate
+from direct observations. Samples differ in condition, age and coverage.
+Neither the design rankings nor the held-out estimates establish causal
+effects. Retention calculations use a November 2026 US CPI proxy. Consult
+[research notes](docs/research-v0.8.md) for methods and sources. Those
+archived notes refer to the former script names. The CLI above supersedes
+the old run instructions.
+
+## Development
+
+- `src/gearmetrics/analysis/` contains the nine research modules.
+- `repository.py` isolates workspaces and CSV I/O. `validation.py` checks inputs.
+- `collectors/` separates the Hub parser, replay and live transports, and commit logic.
+- `tests/v08.json` pins SHA-256 values from the original release.
+- CI builds a wheel and runs offline tests on pushes, pull requests and manual dispatch.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for changes to metrics or data.
+No project license has been selected. Third-party source terms apply to the
+underlying observations. Review redistribution rights before publication.
